@@ -1,0 +1,189 @@
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    width: 980px;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 0 150px 0;
+    margin-top: -60px;
+}
+
+/* LEFT SECTION */
+.left-section {
+    width: 580px;
+    padding-top: 52px;
+}
+
+.fb-logo-text {
+    color: #0866ff;
+    font-size: 60px;
+    font-weight: 700; 
+    letter-spacing: -2.5px; 
+    margin-bottom: 0;
+    margin-left: -5px;
+    display: block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+.slogan {
+    font-size: 28px;
+    font-weight: normal;
+    line-height: 32px;
+    width: 500px;
+    color: #1c1e21;
+    margin-top: -12px;
+    letter-spacing: -0.5px;
+}
+
+/* RIGHT SECTION */
+.right-section {
+    width: 396px;
+}
+
+.login-card {
+    background: white;
+    padding: 16px;
+    padding-bottom: 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* EXACT FACEBOOK ERROR STYLING */
+#error-box {
+    display: none; 
+    background-color: #ffebe8;
+    border: 1px solid #dd3c10;
+    color: #1c1e21;
+    padding: 10px 14px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    text-align: left;
+    border-radius: 4px;
+}
+
+.error-title {
+    font-weight: bold;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+input {
+    height: 52px;
+    margin-bottom: 12px;
+    padding: 14px 16px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 17px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* Red border for error state */
+.error-border {
+    border: 1px solid #f02849 !important;
+}
+
+input:focus {
+    border-color: #0866ff;
+    box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+.login-btn {
+    background-color: #0866ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 0 16px;
+    height: 48px;
+    cursor: pointer;
+    line-height: 48px;
+    margin-top: 4px;
+}
+
+.login-btn:hover { background-color: #166fe5; }
+
+.forgot-link {
+    color: #0866ff;
+    text-decoration: none;
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+.forgot-link:hover { text-decoration: underline; }
+
+.forgot-link-inline {
+    color: #0866ff;
+    text-decoration: none;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #dadde1;
+    margin: 20px 0;
+}
+
+.create-btn {
+    background-color: #42b72a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 0 20px;
+    height: 48px;
+    width: max-content;
+    align-self: center;
+    cursor: pointer;
+    line-height: 48px;
+}
+
+.create-page-text {
+    margin-top: 28px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* FOOTER */
+.footer {
+    background-color: white;
+    width: 100%;
+    padding: 20px 0;
+    position: absolute;
+    bottom: 0;
+    border-top: 1px solid #dddfe2;
+}
+
+.footer-content {
+    width: 980px;
+    margin: 0 auto;
+    color: #737373;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.footer-content a {
+    color: #8a8d91;
+    text-decoration: none;
+    margin-right: 12px;
+}
+
+.meta-info {
+    margin-top: 20px;
+    color: #737373;
+}
